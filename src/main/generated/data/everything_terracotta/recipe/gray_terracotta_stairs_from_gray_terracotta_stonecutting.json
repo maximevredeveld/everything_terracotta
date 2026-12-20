@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:gray_terracotta",
+  "result": {
+    "id": "everything_terracotta:gray_terracotta_stairs"
+  }
+}

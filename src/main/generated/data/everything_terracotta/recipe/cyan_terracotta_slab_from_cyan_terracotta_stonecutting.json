@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:cyan_terracotta",
+  "result": {
+    "count": 2,
+    "id": "everything_terracotta:cyan_terracotta_slab"
+  }
+}

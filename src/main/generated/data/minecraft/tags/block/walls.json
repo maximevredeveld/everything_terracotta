@@ -1,0 +1,21 @@
+{
+  "values": [
+    "everything_terracotta:terracotta_wall",
+    "everything_terracotta:brown_terracotta_wall",
+    "everything_terracotta:red_terracotta_wall",
+    "everything_terracotta:orange_terracotta_wall",
+    "everything_terracotta:yellow_terracotta_wall",
+    "everything_terracotta:lime_terracotta_wall",
+    "everything_terracotta:green_terracotta_wall",
+    "everything_terracotta:cyan_terracotta_wall",
+    "everything_terracotta:light_blue_terracotta_wall",
+    "everything_terracotta:blue_terracotta_wall",
+    "everything_terracotta:purple_terracotta_wall",
+    "everything_terracotta:magenta_terracotta_wall",
+    "everything_terracotta:pink_terracotta_wall",
+    "everything_terracotta:white_terracotta_wall",
+    "everything_terracotta:light_gray_terracotta_wall",
+    "everything_terracotta:gray_terracotta_wall",
+    "everything_terracotta:black_terracotta_wall"
+  ]
+}

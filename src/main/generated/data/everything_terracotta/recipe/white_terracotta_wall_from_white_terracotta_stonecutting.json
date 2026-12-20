@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:white_terracotta",
+  "result": {
+    "id": "everything_terracotta:white_terracotta_wall"
+  }
+}
