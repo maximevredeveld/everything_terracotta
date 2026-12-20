@@ -2,7 +2,7 @@
 
 This first version adds plain and coloured stairs, slabs, buttons, walls, and pressure plates.
 
-![Terracotta blocks]()
+![Terracotta blocks](https://github.com/maximevredeveld/everything_terracotta/blob/master/images/everything_terracotta.png)
 
 ### What's to come
 - Glazed variants
