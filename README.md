@@ -2,6 +2,8 @@
 
 This first version adds plain and coloured stairs, slabs, buttons, walls, and pressure plates.
 
+![Terracotta blocks]()
+
 ### What's to come
 - Glazed variants
 - Undye coloured terracotta blocks
